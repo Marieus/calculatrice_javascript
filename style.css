@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+#afficheur {
+    width: 200px;
+    height: 40px;
+    font-size: 24px;
+    text-align: right;
+    margin-bottom: 10px;
+    padding: 5px;
+}
+.button {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    margin: 0 auto;
+}
+
+.btn {
+    margin: 5px;
+    font-size: 20px;
+}
+
+#form-calculatrice-1 { grid-area: 1 / 1 / 2 / 2; }
+#form-calculatrice-2 { grid-area: 1 / 2 / 2 / 3; }
+#form-calculatrice-3 { grid-area: 1 / 3 / 2 / 4; }
+#form-calculatrice-4 { grid-area: 2 / 1 / 3 / 2; }
+#form-calculatrice-5 { grid-area: 2 / 2 / 3 / 3; }
+#form-calculatrice-6 { grid-area: 2 / 3 / 3 / 4; }
+#form-calculatrice-7 { grid-area: 3 / 1 / 4 / 2; }
+#form-calculatrice-8 { grid-area: 3 / 2 / 4 / 3; }
+#form-calculatrice-9 { grid-area: 3 / 3 / 4 / 4; }
+#form-calculatrice-0 { grid-area: 4 / 2 / 5 / 3; }
+#form-calculatrice-plus { grid-area: 1 / 4 / 2 / 5; }
+#form-calculatrice-minus { grid-area: 2 / 4 / 3 / 5; }
+#form-calculatrice-multiply { grid-area: 3 / 4 / 4 / 5; }
+#form-calculatrice-divide { grid-area: 4 / 4 / 5 / 5; }
+#form-calculatrice-del { grid-area: 4 / 1 / 5 / 2; }
+#form-calculatrice-equal { grid-area: 5 / 1 / 6 / 4; }
